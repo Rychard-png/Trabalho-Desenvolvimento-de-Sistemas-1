@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 255, 255);
+    display:flex;
+    flex-direction: column;
+    margin: 0;
+    max-height: 80%;
+}
+
+
+h2{
+    color: rgb(0, 136, 255);
+}
+header {
+    background-color: rgb(252, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+
+}
+.apresentação{
+    background-color: rgb(255, 255, 255);
+    border: 1px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+;
+}
+
+nav {
+    background-color: #850101;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav a:hover{
+    color: rgb(219, 31, 31);
+}
+main {
+    padding: 20px;
+
+}
+
+.banner img {
+    width: 100%;
+    height: 500px;
+    justify-items: left;
+    margin:0;
+    padding: 0;
+    border-radius: 20px;
+}
+button {
+   
+    background-color: rgb(255, 24, 24);
+    color: white;
+    border: none;
+    margin-top: 20px;
+    border-radius: 200px;
+    padding: 20px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: blue;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1%;
+    padding-top: 1%;
+    margin-top: 6%;
+    box-sizing: border-box;
+}
+#valores li{
+    color: rgb(8, 8, 8);
+    font-size: 20px;
+}
+
+#Historia p{
+    text-align: justify;
+    font-size: 20px;
+}
+#Missao p{
+    font-size: 20px;
+}
+#visao p{
+    font-size: 20px;
+}
+.ppp img{
+    width: 100%;
+    height: 650px;
+    border-radius: 33px;
+    margin-top: 100px;
+    box-sizing:content-box;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+.formulario{
+    text-align: center;
+    margin: 100px;
+    font-size: 20px;
+}
+#mensagem{
+    width: 200px;
+    height: 200px;
+    margin-right: 100px;
+    padding-bottom: 40px;
+}
+.mensagem{
+    padding-top: 10px;
+    margin-top: 10px;
+}
+.produtos{
+    
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    display: flex;
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-left: 90px;
+    box-shadow: 5px 5px 15px 0px rgba(0,0,0,0.3);
+    padding-top: 10px;
+    padding-left: -10px;
+   background-color: rgb(255, 255, 255);
+   margin-right: 100px;
+  
+   
+}
+.produto{
+    font-size: 12px;
+    text-align: justify;
+     padding-right: -30px;
+     padding-bottom: 80px;
+     border-radius: 10px;
+     padding-left: 10px;
+     padding-right: 10px;
+}
+.produtos img{
+   margin-left:30px ;
+   margin-bottom: 30px;
+   margin-top: 30px;
+    width: 240px;
+}
+.produtos button{
+    margin-left:100px;     
+    justify-content: space-around;
+    
+}
+.promocoes{
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    display: flex;
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-left: 90px;
+    box-shadow: 5px 5px 15px 0px rgba(0,0,0,0.3);
+    padding-top: 10px;
+    padding-left: 10px;
+   background-color: rgb(255, 255, 255);
+   margin-right: 100px;
+   
+}
+.promocoes img{
+    width: 200px;
+}
+.promocoes h3{
+    text-decoration: line-through red;
+
+}
+.corpo{
+    background-color: rgb(56, 46, 46);
+}
+.formulario{
+    color: aliceblue;
+}
+#nome{
+   width: 1000px;
+    border-radius:10px ;
+    color: rgb(0, 0, 0);
+    margin-right: 40px;
+    margin-bottom: 20px;
+}
+#email{
+      width:  1000px;
+    border-radius:10px ;
+    color: rgb(0, 0, 0);
+     margin-right: 40px;
+    margin-bottom: 20px;
+}
+#telefone{
+      width:  1000px;
+    border-radius:10px ;
+     margin-right: 40px;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+}
+#assunto{
+      width:  1000px;
+       margin-right: 40px;
+    margin-bottom: 20px;
+    border-radius:10px ;
+    color: rgb(0, 0, 0);
+}
+#mensagem{
+    height: 30px;
+      width:  1000px;
+    border-radius:10px ;
+     margin-right: 40px;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+}
+h3{
+    font-family: monospace;
+    font-size: 40px;
+}
+h4{
+     font-family: monospace;
+    font-size: 40px;
+}
+#Historia{
+    box-shadow: 5px 5px 15px 0px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    padding-left: 10px;
+}
+#Missao{
+    margin-top: 20px;
+    box-shadow: 5px 5px 15px 0px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    padding-left: 10px;
+}
+#visao{
+     margin-top: 20px;
+    box-shadow: 5px 5px 15px 0px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    padding-left: 10px;
+}
+#valores {
+     margin-top: 20px;
+    box-shadow: 5px 5px 15px 0px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
